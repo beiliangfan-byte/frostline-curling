@@ -1,5 +1,9 @@
 # Frostline — Aurora Curling
 
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/beiliangfan-byte/frostline-curling/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/beiliangfan-byte/frostline-curling/reward.svg)
+
 An original, complete curling game that plays offline in a desktop browser
 from static files. Built for the make.fun bounty
 "Make the best curling game".
