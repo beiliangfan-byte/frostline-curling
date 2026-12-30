@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Frostline — Aurora Curling: a ten-end, sweep-and-steer curling game under northern lights,
+// packaged as one self-contained page so it plays offline with no network request at all.
+const ENTRY_TITLE = 'Frostline — Aurora Curling';
+console.log(`${ENTRY_TITLE}: copying game/ and screenshots/ to ${out}`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
